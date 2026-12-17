@@ -9,7 +9,7 @@
 //! its props. It follows the page's AJAX requests and Inertia visits, and keeps the most recent
 //! requests in memory.
 //!
-//! This crate targets Laravel Rust 0.3, which is in beta, and may need changes when the framework
+//! This crate targets Laravel Rust 0.4, which is in beta, and may need changes when the framework
 //! releases breaking changes.
 //!
 //! # Installation
@@ -205,7 +205,7 @@ impl ServiceProvider for DebugbarServiceProvider {
                     "Laravel Cloud": app_config.laravel_cloud,
                 }),
                 runtime: json!({
-                    "Framework": "Laravel Rust 0.3",
+                    "Framework": "Laravel Rust 0.4",
                     "OS": format!("{}/{}", std::env::consts::OS, std::env::consts::ARCH),
                     "PID": std::process::id(),
                     "CPUs": std::thread::available_parallelism().map_or(1, std::num::NonZero::get),

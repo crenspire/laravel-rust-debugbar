@@ -1,7 +1,7 @@
 # Debugbar for Laravel Rust
 
 <!-- crenspire:header -->
-![Laravel Rust 0.3](https://img.shields.io/badge/Laravel%20Rust-0.3-ff2d20) ![Rust 1.99+](https://img.shields.io/badge/rust-1.99%2B-dea584) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![Laravel Rust 0.4](https://img.shields.io/badge/Laravel%20Rust-0.4-ff2d20) ![Rust 1.99+](https://img.shields.io/badge/rust-1.99%2B-dea584) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Also available for Laravel Go: [crenspire/laravel-go-debugbar](https://github.com/crenspire/laravel-go-debugbar).
 
@@ -49,7 +49,7 @@ The bar itself shows the request's duration and its query count and time, and co
 The toolbar is built with plain JavaScript in a shadow root, styled like shadcn/ui in light and dark mode, so it never clashes with your page's CSS.
 
 > [!WARNING]
-> Debugbar targets Laravel Rust 0.3, which is a beta. It may break with framework releases until Laravel Rust reaches 1.0.
+> Debugbar targets Laravel Rust 0.4, which is a beta. It may break with framework releases until Laravel Rust reaches 1.0.
 
 > [!CAUTION]
 > The toolbar shows queries, the session, headers, and the logged-in user. It is on by default only while `APP_DEBUG` is `true` and `APP_ENV` isn't `production`. Never turn it on where strangers can reach your application.
@@ -233,7 +233,7 @@ Queries, errors, dumps, and measures are seen either way. Run the crate's own te
 <a name="limitations"></a>
 ## Limitations
 
-Laravel Rust 0.3 doesn't let a package see everything, so the debugbar doesn't show:
+Laravel Rust 0.4 doesn't let a package see everything, so the debugbar doesn't show:
 
 - **The values of most query bindings.** Laravel shows only the types of bound values, except those bound with `bind_visible`.
 - **Dispatched events** and **gate checks**, which the framework doesn't trace.
